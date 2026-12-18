@@ -1,2 +1,7 @@
 # CreateWithCode
-Contains Unreal Engine C++ project with custom player controller and inventory components scripts
+
+Contains Unreal Engine C++ project which for now has scripts for
+- Custom Player Controller
+- Inventory Component
+
+![Preview](./Saved/ue584_inv_system.gif)
